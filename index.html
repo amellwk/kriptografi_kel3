@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light">
+    <title>Kriptografi - 5 Teknik Enkripsi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrap" id="top">
+
+        <nav class="nav" aria-label="Navigasi bagian">
+            <a class="brand" href="#top">
+                <span class="logo" aria-hidden="true">K</span>
+                KRIPTOGRAFI
+            </a>
+
+            <div class="links">
+                <a href="#playground">Home</a>
+                <a href="#t1">Substitusi</a>
+                <a href="#t2">Blocking</a>
+                <a href="#t3">Permutasi</a>
+                <a href="#t4">Ekspansi</a>
+                <a href="#t5">Pemampatan</a>
+            </div>
+        </nav>
+
+        <h1 class="sr-only">Kriptografi: 5 Teknik Enkripsi</h1>
+
+        <main>
+
+            <section class="card" id="playground" aria-labelledby="jt0">
+                <div class="card-head th0">
+                    <span class="num" aria-hidden="true">&#9998;</span>
+                    <div>
+                        <h2 id="jt0">5 Teknik Enkripsi</h2>
+                    </div>
+                </div>
+
+                <div class="body">
+                    <label for="plain">
+                        <span class="dot d0" aria-hidden="true">&#9998;</span>
+                        Plaintext
+                    </label>
+                    <textarea id="plain" spellcheck="false">__PLAINTEXT__</textarea>
+
+                    <div class="keys">
+
+                        <div class="field">
+                            <label for="geser">
+                                <span class="dot d1" aria-hidden="true">1</span>
+                                Substitusi: geser Caesar
+                            </label>
+                            <input type="number" id="geser" value="5" min="1" max="25">
+                            <small>Angka 1 sampai 25</small>
+                        </div>
+
+                        <div class="field">
+                            <label for="kolom">
+                                <span class="dot d2" aria-hidden="true">2</span>
+                                Blocking: jumlah kolom
+                            </label>
+                            <input type="number" id="kolom" value="5" min="2" max="20">
+                            <small>Angka 2 sampai 20</small>
+                        </div>
+
+                        <div class="field">
+                            <label for="aturan">
+                                <span class="dot d3" aria-hidden="true">3</span>
+                                Permutasi: aturan blok
+                            </label>
+                            <input type="text" id="aturan" value="4 1 3 2">
+                            <small>Urutan angka 1..n, contoh 4 1 3 2</small>
+                        </div>
+
+                        <div class="field">
+                            <label for="ekv">
+                                <span class="dot d4" aria-hidden="true">4</span>
+                                Ekspansi: akhiran vokal / genap
+                            </label>
+                            <input type="text" id="ekv" value="ELF" maxlength="10" autocomplete="off" spellcheck="false">
+                            <small>Ditambah ke kata berawalan vokal atau angka genap</small>
+                        </div>
+
+                        <div class="field">
+                            <label for="ekk">
+                                <span class="dot d4" aria-hidden="true">4</span>
+                                Ekspansi: akhiran konsonan / ganjil
+                            </label>
+                            <input type="text" id="ekk" value="XR" maxlength="10" autocomplete="off" spellcheck="false">
+                            <small>Ditambah ke kata berawalan konsonan atau angka ganjil</small>
+                        </div>
+
+                        <div class="field">
+                            <label for="ke">
+                                <span class="dot d5" aria-hidden="true">5</span>
+                                Pemampatan: hapus ke-
+                            </label>
+                            <input type="number" id="ke" value="5" min="2" max="20">
+                            <small>Angka 2 sampai 20</small>
+                        </div>
+
+                        <div class="field">
+                            <span class="fl">
+                                <span class="dot d3" aria-hidden="true">3</span>
+                                Opsi tambahan
+                            </span>
+                            <label class="toggle">
+                                <input type="checkbox" id="us">
+                                Permutasi: spasi jadi _
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+                        <button id="go">Enkripsi Semua Teknik</button>
+                        <button class="ghost" id="reset">Kembalikan Default</button>
+                    </div>
+
+                    <div class="err" id="err" role="alert"></div>
+                </div>
+            </section>
+
+            <div id="out"></div>
+
+        </main>
+
+        <footer class="foot">
+            <b>Tugas Kriptografi</b> &middot; Substitusi, Blocking, Permutasi, Ekspansi, Pemampatan
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
